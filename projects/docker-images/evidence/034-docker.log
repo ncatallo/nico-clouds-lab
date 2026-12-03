@@ -1,0 +1,7 @@
+IMAGE                                                                     CREATED        CREATED BY                                                                              SIZE      COMMENT
+sha256:b38328bee75cd29de9a1bd456d45c00e9aa414cce13d2e6304365eb8a7e69456   1 second ago   CMD ["/server"]                                                                         0B        buildkit.dockerfile.v0
+<missing>                                                                 1 second ago   EXPOSE 8080/tcp                                                                         0B        buildkit.dockerfile.v0
+<missing>                                                                 1 second ago   USER 65532:65532                                                                        0B        buildkit.dockerfile.v0
+<missing>                                                                 1 second ago   COPY /server /server # buildkit                                                         8.07MB    buildkit.dockerfile.v0
+<missing>                                                                 1 second ago   COPY /etc/ssl/certs/ca-certificates.crt /etc/ssl/certs/ca-certificates.crt # buildkit   222kB     buildkit.dockerfile.v0
+<missing>                                                                 10 days ago    # debian.sh --arch 'arm64' out/ 'bookworm' '@1795392000'                                97.2MB    debuerreotype 0.17

@@ -1,0 +1,8 @@
+# syntax=docker/dockerfile:1
+ARG GO_BASE=golang:1.26-bookworm
+FROM ${GO_BASE}
+WORKDIR /app
+COPY . .
+RUN go mod download
+RUN --mount=type=cache,target=/root/.cache/go-build CGO_ENABLED=0 go build -o /server .
+CMD ["/server"]

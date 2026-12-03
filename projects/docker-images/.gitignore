@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+experiment/.venv/
+experiment/__pycache__/
+experiment/tests/__pycache__/
+experiment/work/
+experiment/results/**/*.tar
+*.pyc
+
+experiment/results/
+._*

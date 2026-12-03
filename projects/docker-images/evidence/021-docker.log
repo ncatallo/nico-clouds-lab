@@ -1,0 +1,48 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from build-ordered.Dockerfile
+#1 transferring dockerfile: 308B done
+#1 DONE 0.0s
+
+#2 resolve image config for docker-image://docker.io/docker/dockerfile:1
+#2 DONE 0.3s
+
+#3 docker-image://docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
+#3 CACHED
+
+#4 [internal] load metadata for docker.io/library/golang@sha256:ea47ee45f1284d60f9cc09cb2c3bb4f508c256b640bd8bb30342ff13d1adcb52
+#4 DONE 0.0s
+
+#5 [internal] load .dockerignore
+#5 transferring context: 67B done
+#5 DONE 0.0s
+
+#6 [build 1/6] FROM docker.io/library/golang@sha256:ea47ee45f1284d60f9cc09cb2c3bb4f508c256b640bd8bb30342ff13d1adcb52
+#6 DONE 0.0s
+
+#7 [build 2/6] WORKDIR /app
+#7 CACHED
+
+#8 [internal] load build context
+#8 transferring context: 2.04kB done
+#8 DONE 0.0s
+
+#9 [build 3/6] COPY go.mod go.sum ./
+#9 DONE 0.0s
+
+#10 [build 4/6] RUN go mod download
+#10 DONE 0.2s
+
+#11 [build 5/6] COPY . .
+#11 DONE 0.0s
+
+#12 [build 6/6] RUN --mount=type=cache,target=/root/.cache/go-build CGO_ENABLED=0 go build -o /server .
+#12 DONE 0.3s
+
+#13 exporting to image
+#13 exporting layers 0.0s done
+#13 writing image sha256:2fd81f971cb38cc2f5c8acc878d35e0901e91c0ac4a7a299e9eb2552488a01d8 done
+#13 naming to docker.io/library/nico-imglab:20261203t151419z-ordered done
+#13 DONE 0.0s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/3qg063fpm9of97q718zp12nff

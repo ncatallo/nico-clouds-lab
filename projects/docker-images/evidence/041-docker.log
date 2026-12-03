@@ -1,0 +1,8 @@
+IMAGE                                                                     CREATED                  CREATED BY                                                                              SIZE      COMMENT
+sha256:cf80d6df9e80ea5a2484c47c6c127fb9f302978f68f8530bf45c96915605bbdc   Less than a second ago   CMD ["/server"]                                                                         0B        buildkit.dockerfile.v0
+<missing>                                                                 Less than a second ago   EXPOSE 8080/tcp                                                                         0B        buildkit.dockerfile.v0
+<missing>                                                                 Less than a second ago   USER 65532:65532                                                                        0B        buildkit.dockerfile.v0
+<missing>                                                                 Less than a second ago   COPY /server /server # buildkit                                                         8.07MB    buildkit.dockerfile.v0
+<missing>                                                                 Less than a second ago   COPY /etc/ssl/certs/ca-certificates.crt /etc/ssl/certs/ca-certificates.crt # buildkit   222kB     buildkit.dockerfile.v0
+<missing>                                                                 3 weeks ago              CMD ["/bin/sh"]                                                                         0B        buildkit.dockerfile.v0
+<missing>                                                                 3 weeks ago              ADD alpine-minirootfs-3.24.4-aarch64.tar.gz / # buildkit                                8.66MB    buildkit.dockerfile.v0

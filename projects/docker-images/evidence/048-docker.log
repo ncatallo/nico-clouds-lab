@@ -1,0 +1,6 @@
+IMAGE                                                                     CREATED                  CREATED BY                                                                              SIZE      COMMENT
+sha256:2d45a04778dcf71e1939a5d8ae6c80078171e241efd2f40710dbee01da2c1e99   Less than a second ago   CMD ["/server"]                                                                         0B        buildkit.dockerfile.v0
+<missing>                                                                 Less than a second ago   EXPOSE 8080/tcp                                                                         0B        buildkit.dockerfile.v0
+<missing>                                                                 Less than a second ago   USER 65532:65532                                                                        0B        buildkit.dockerfile.v0
+<missing>                                                                 Less than a second ago   COPY /server /server # buildkit                                                         8.07MB    buildkit.dockerfile.v0
+<missing>                                                                 Less than a second ago   COPY /etc/ssl/certs/ca-certificates.crt /etc/ssl/certs/ca-certificates.crt # buildkit   222kB     buildkit.dockerfile.v0

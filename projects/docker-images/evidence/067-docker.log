@@ -1,0 +1,23 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from build-stop-shell.Dockerfile
+#1 transferring dockerfile: 152B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/nico-imglab:20261203t151419z-debian
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/1] FROM docker.io/library/nico-imglab:20261203t151419z-debian
+#4 DONE 0.0s
+
+#5 exporting to image
+#5 exporting layers done
+#5 writing image sha256:5ead74a772fa77496742fb1132a2b9e3c73e9cea7ceda455d694bcae1fde580e done
+#5 naming to docker.io/library/nico-imglab:20261203t151419z-stop-shell done
+#5 DONE 0.0s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/6udx3550kg95wgbd5ubn3bdym

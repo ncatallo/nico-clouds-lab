@@ -1,0 +1,97 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from build-apt-same.Dockerfile
+#1 transferring dockerfile: 250B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/debian@sha256:e67eeead736ff7bbe258ef088bff683635c561b1fcfefad0806c1df4ab49ce0e
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/2] FROM docker.io/library/debian@sha256:e67eeead736ff7bbe258ef088bff683635c561b1fcfefad0806c1df4ab49ce0e
+#4 CACHED
+
+#5 [2/2] RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates && rm -rf /var/lib/apt/lists/*
+#5 0.103 Get:1 http://deb.debian.org/debian bookworm InRelease [151 kB]
+#5 0.144 Get:2 http://deb.debian.org/debian bookworm-updates InRelease [55.4 kB]
+#5 0.159 Get:3 http://deb.debian.org/debian-security bookworm-security InRelease [34.8 kB]
+#5 0.182 Get:4 http://deb.debian.org/debian bookworm/main arm64 Packages [8689 kB]
+#5 0.306 Get:5 http://deb.debian.org/debian bookworm-updates/main arm64 Packages [6936 B]
+#5 0.306 Get:6 http://deb.debian.org/debian-security bookworm-security/main arm64 Packages [384 kB]
+#5 1.069 Fetched 9322 kB in 1s (9369 kB/s)
+#5 1.069 Reading package lists...
+#5 1.485 Reading package lists...
+#5 1.878 Building dependency tree...
+#5 1.965 Reading state information...
+#5 2.060 The following additional packages will be installed:
+#5 2.060   libssl3 openssl
+#5 2.071 The following NEW packages will be installed:
+#5 2.072   ca-certificates libssl3 openssl
+#5 2.109 0 upgraded, 3 newly installed, 0 to remove and 6 not upgraded.
+#5 2.109 Need to get 3400 kB of archives.
+#5 2.109 After this operation, 8942 kB of additional disk space will be used.
+#5 2.109 Get:1 http://deb.debian.org/debian-security bookworm-security/main arm64 libssl3 arm64 3.0.22-1~deb12u2 [1829 kB]
+#5 2.197 Get:2 http://deb.debian.org/debian-security bookworm-security/main arm64 openssl arm64 3.0.22-1~deb12u2 [1410 kB]
+#5 2.223 Get:3 http://deb.debian.org/debian-security bookworm-security/main arm64 ca-certificates all 20250419~deb12u2 [161 kB]
+#5 2.300 debconf: delaying package configuration, since apt-utils is not installed
+#5 2.313 Fetched 3400 kB in 0s (22.8 MB/s)
+#5 2.322 Selecting previously unselected package libssl3:arm64.
+#5 2.322 (Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 6090 files and directories currently installed.)
+#5 2.325 Preparing to unpack .../libssl3_3.0.22-1~deb12u2_arm64.deb ...
+#5 2.328 Unpacking libssl3:arm64 (3.0.22-1~deb12u2) ...
+#5 2.420 Selecting previously unselected package openssl.
+#5 2.420 Preparing to unpack .../openssl_3.0.22-1~deb12u2_arm64.deb ...
+#5 2.421 Unpacking openssl (3.0.22-1~deb12u2) ...
+#5 2.498 Selecting previously unselected package ca-certificates.
+#5 2.499 Preparing to unpack .../ca-certificates_20250419~deb12u2_all.deb ...
+#5 2.500 Unpacking ca-certificates (20250419~deb12u2) ...
+#5 2.521 Setting up libssl3:arm64 (3.0.22-1~deb12u2) ...
+#5 2.524 Setting up openssl (3.0.22-1~deb12u2) ...
+#5 2.529 Setting up ca-certificates (20250419~deb12u2) ...
+#5 2.564 debconf: unable to initialize frontend: Dialog
+#5 2.564 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#5 2.564 debconf: falling back to frontend: Readline
+#5 2.565 debconf: unable to initialize frontend: Readline
+#5 2.565 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC contains: /etc/perl /usr/local/lib/aarch64-linux-gnu/perl/5.36.0 /usr/local/share/perl/5.36.0 /usr/lib/aarch64-linux-gnu/perl5/5.36 /usr/share/perl5 /usr/lib/aarch64-linux-gnu/perl-base /usr/lib/aarch64-linux-gnu/perl/5.36 /usr/share/perl/5.36 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 7.)
+#5 2.565 debconf: falling back to frontend: Teletype
+#5 2.758 Updating certificates in /etc/ssl/certs...
+#5 3.018 148 added, 0 removed; done.
+#5 3.030 Processing triggers for libc-bin (2.36-9+deb12u14) ...
+#5 3.036 Processing triggers for ca-certificates (20250419~deb12u2) ...
+#5 3.039 Updating certificates in /etc/ssl/certs...
+#5 3.246 0 added, 0 removed; done.
+#5 3.246 Running hooks in /etc/ca-certificates/update.d...
+#5 3.247 done.
+#5 DONE 3.3s
+
+#6 exporting to image
+#6 exporting layers 0.0s done
+#6 writing image sha256:55de0a04e0a2deb526c8c90d0b9ce62e9d3549d483c2b8c428479084e36c2b63 done
+#6 naming to docker.io/library/nico-imglab:20261203t151419z-apt-same done
+#6 DONE 0.0s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/z4j7dqntv13s48kixw2nqe6qk

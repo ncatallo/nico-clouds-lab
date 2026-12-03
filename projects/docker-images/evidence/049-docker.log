@@ -1,0 +1,33 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from build-deleted.Dockerfile
+#1 transferring dockerfile: 196B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/alpine@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/3] FROM docker.io/library/alpine@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+#4 CACHED
+
+#5 [internal] load build context
+#5 transferring context: 74B done
+#5 DONE 0.0s
+
+#6 [2/3] COPY fake-token.txt /fake-token.txt
+#6 DONE 0.0s
+
+#7 [3/3] RUN rm /fake-token.txt
+#7 DONE 0.1s
+
+#8 exporting to image
+#8 exporting layers done
+#8 writing image sha256:e4b907b6ed1bfbf0a2f5bed82c3258d9bef7e5794611e818ffd70498dd08a8d7 done
+#8 naming to docker.io/library/nico-imglab:20261203t151419z-deleted done
+#8 DONE 0.0s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/4irxvp6afu02a633jhcjvtaah

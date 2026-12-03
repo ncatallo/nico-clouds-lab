@@ -1,0 +1,53 @@
+{
+  "checked_at_utc": "2026-12-03T15:18:00.100523+00:00",
+  "checks": [
+    {
+      "variant": "naive",
+      "file_present_expected": true,
+      "exit_code": 0,
+      "argv": [
+        "docker",
+        "run",
+        "--rm",
+        "--entrypoint",
+        "/bin/sh",
+        "nico-imglab:20261203t151419z-naive",
+        "-c",
+        "test -f /app/.env"
+      ],
+      "output": ""
+    },
+    {
+      "variant": "ignored",
+      "file_present_expected": false,
+      "exit_code": 0,
+      "argv": [
+        "docker",
+        "run",
+        "--rm",
+        "--entrypoint",
+        "/bin/sh",
+        "nico-imglab:20261203t151419z-ignored",
+        "-c",
+        "test ! -f /app/.env"
+      ],
+      "output": ""
+    },
+    {
+      "variant": "ordered",
+      "file_present_expected": false,
+      "exit_code": 0,
+      "argv": [
+        "docker",
+        "run",
+        "--rm",
+        "--entrypoint",
+        "/bin/sh",
+        "nico-imglab:20261203t151419z-ordered",
+        "-c",
+        "test ! -f /app/.env"
+      ],
+      "output": ""
+    }
+  ]
+}

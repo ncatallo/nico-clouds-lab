@@ -1,0 +1,54 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from build-scratch.Dockerfile
+#1 transferring dockerfile: 473B done
+#1 DONE 0.0s
+
+#2 resolve image config for docker-image://docker.io/docker/dockerfile:1
+#2 DONE 0.2s
+
+#3 docker-image://docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
+#3 CACHED
+
+#4 [internal] load metadata for docker.io/library/golang@sha256:ea47ee45f1284d60f9cc09cb2c3bb4f508c256b640bd8bb30342ff13d1adcb52
+#4 DONE 0.0s
+
+#5 [internal] load .dockerignore
+#5 transferring context: 67B done
+#5 DONE 0.0s
+
+#6 [build 1/6] FROM docker.io/library/golang@sha256:ea47ee45f1284d60f9cc09cb2c3bb4f508c256b640bd8bb30342ff13d1adcb52
+#6 DONE 0.0s
+
+#7 [internal] load build context
+#7 transferring context: 112B done
+#7 DONE 0.0s
+
+#8 [build 4/6] RUN go mod download
+#8 CACHED
+
+#9 [build 5/6] COPY . .
+#9 CACHED
+
+#10 [build 2/6] WORKDIR /app
+#10 CACHED
+
+#11 [build 3/6] COPY go.mod go.sum ./
+#11 CACHED
+
+#12 [build 6/6] RUN --mount=type=cache,target=/root/.cache/go-build CGO_ENABLED=0 go build -o /server .
+#12 CACHED
+
+#13 [stage-1 1/2] COPY --from=build /etc/ssl/certs/ca-certificates.crt /etc/ssl/certs/ca-certificates.crt
+#13 DONE 0.0s
+
+#14 [stage-1 2/2] COPY --from=build /server /server
+#14 DONE 0.0s
+
+#15 exporting to image
+#15 exporting layers 0.0s done
+#15 writing image sha256:2d45a04778dcf71e1939a5d8ae6c80078171e241efd2f40710dbee01da2c1e99 done
+#15 naming to docker.io/library/nico-imglab:20261203t151419z-scratch done
+#15 DONE 0.0s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/hw1m1p8yd5exvxy58g4om6w4c

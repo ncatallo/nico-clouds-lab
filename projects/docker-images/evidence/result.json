@@ -1,0 +1,391 @@
+{
+  "created_at_utc": "2026-12-03T15:14:19.545681+00:00",
+  "run_id": "20261203T151419Z",
+  "repeat": 3,
+  "host": {
+    "system": "Darwin",
+    "machine": "arm64"
+  },
+  "errors": [],
+  "bases": {
+    "go": "golang@sha256:ea47ee45f1284d60f9cc09cb2c3bb4f508c256b640bd8bb30342ff13d1adcb52",
+    "debian": "debian@sha256:e67eeead736ff7bbe258ef088bff683635c561b1fcfefad0806c1df4ab49ce0e",
+    "alpine": "alpine@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf"
+  },
+  "sizes": {
+    "naive": {
+      "image": "nico-imglab:20261203t151419z-naive",
+      "bytes": 846869560,
+      "image_id": "sha256:5c186bb0a387e26e44fd1fda88d0f4dd97cdc4e68cb84b5c8b19f2cc6b1b25da",
+      "platform": "linux/arm64",
+      "binary_sha256": "afd1b71b6b8d82003359c0a67b55b9a785b2d34116c4caa9b7ca6e04954c4118",
+      "binary_bytes": 8069437,
+      "http_body": "Nico Clouds : meme serveur, autre image.\n",
+      "identity": {
+        "gid": 0,
+        "pid": 1,
+        "project": "e9346532-070b-42b7-9e7a-bdd15c79bdeb",
+        "root_write_allowed": true,
+        "uid": 0
+      },
+      "build": {
+        "duration_s": 5.512539624993224,
+        "log": "007-docker.log",
+        "modules_cached": false
+      }
+    },
+    "ignored": {
+      "image": "nico-imglab:20261203t151419z-ignored",
+      "bytes": 846799553,
+      "image_id": "sha256:efe869fcd489b14444b712eadc9f2b28b15ed32b8ba3af5aabe5b9eca16a6be3",
+      "platform": "linux/arm64",
+      "binary_sha256": "afd1b71b6b8d82003359c0a67b55b9a785b2d34116c4caa9b7ca6e04954c4118",
+      "binary_bytes": 8069437,
+      "http_body": "Nico Clouds : meme serveur, autre image.\n",
+      "identity": {
+        "gid": 0,
+        "pid": 1,
+        "project": "e9346532-070b-42b7-9e7a-bdd15c79bdeb",
+        "root_write_allowed": true,
+        "uid": 0
+      },
+      "build": {
+        "duration_s": 1.178659165976569,
+        "log": "014-docker.log",
+        "modules_cached": false
+      }
+    },
+    "ordered": {
+      "image": "nico-imglab:20261203t151419z-ordered",
+      "bytes": 846799805,
+      "image_id": "sha256:2fd81f971cb38cc2f5c8acc878d35e0901e91c0ac4a7a299e9eb2552488a01d8",
+      "platform": "linux/arm64",
+      "binary_sha256": "afd1b71b6b8d82003359c0a67b55b9a785b2d34116c4caa9b7ca6e04954c4118",
+      "binary_bytes": 8069437,
+      "http_body": "Nico Clouds : meme serveur, autre image.\n",
+      "identity": {
+        "gid": 0,
+        "pid": 1,
+        "project": "e9346532-070b-42b7-9e7a-bdd15c79bdeb",
+        "root_write_allowed": true,
+        "uid": 0
+      },
+      "build": {
+        "duration_s": 1.0750433329958469,
+        "log": "021-docker.log",
+        "modules_cached": false
+      }
+    },
+    "debian": {
+      "image": "nico-imglab:20261203t151419z-debian",
+      "bytes": 105539736,
+      "image_id": "sha256:b38328bee75cd29de9a1bd456d45c00e9aa414cce13d2e6304365eb8a7e69456",
+      "platform": "linux/arm64",
+      "binary_sha256": "afd1b71b6b8d82003359c0a67b55b9a785b2d34116c4caa9b7ca6e04954c4118",
+      "binary_bytes": 8069437,
+      "http_body": "Nico Clouds : meme serveur, autre image.\n",
+      "identity": {
+        "gid": 65532,
+        "pid": 1,
+        "project": "e9346532-070b-42b7-9e7a-bdd15c79bdeb",
+        "root_write_allowed": false,
+        "uid": 65532
+      },
+      "build": {
+        "duration_s": 0.9904805420082994,
+        "log": "028-docker.log",
+        "modules_cached": true
+      }
+    },
+    "alpine": {
+      "image": "nico-imglab:20261203t151419z-alpine",
+      "bytes": 16948687,
+      "image_id": "sha256:cf80d6df9e80ea5a2484c47c6c127fb9f302978f68f8530bf45c96915605bbdc",
+      "platform": "linux/arm64",
+      "binary_sha256": "afd1b71b6b8d82003359c0a67b55b9a785b2d34116c4caa9b7ca6e04954c4118",
+      "binary_bytes": 8069437,
+      "http_body": "Nico Clouds : meme serveur, autre image.\n",
+      "identity": {
+        "gid": 65532,
+        "pid": 1,
+        "project": "e9346532-070b-42b7-9e7a-bdd15c79bdeb",
+        "root_write_allowed": false,
+        "uid": 65532
+      },
+      "build": {
+        "duration_s": 0.478019125002902,
+        "log": "035-docker.log",
+        "modules_cached": true
+      }
+    },
+    "scratch": {
+      "image": "nico-imglab:20261203t151419z-scratch",
+      "bytes": 8291510,
+      "image_id": "sha256:2d45a04778dcf71e1939a5d8ae6c80078171e241efd2f40710dbee01da2c1e99",
+      "platform": "linux/arm64",
+      "binary_sha256": "afd1b71b6b8d82003359c0a67b55b9a785b2d34116c4caa9b7ca6e04954c4118",
+      "binary_bytes": 8069437,
+      "http_body": "Nico Clouds : meme serveur, autre image.\n",
+      "identity": {
+        "gid": 65532,
+        "pid": 1,
+        "project": "e9346532-070b-42b7-9e7a-bdd15c79bdeb",
+        "root_write_allowed": false,
+        "uid": 65532
+      },
+      "build": {
+        "duration_s": 0.4670435840380378,
+        "log": "042-docker.log",
+        "modules_cached": true
+      }
+    }
+  },
+  "cache": [
+    {
+      "index": 1,
+      "variant": "naive",
+      "duration_s": 1.0797209169832058,
+      "log": "061-docker.log",
+      "modules_cached": false
+    },
+    {
+      "index": 1,
+      "variant": "ordered",
+      "duration_s": 0.7931564999744296,
+      "log": "062-docker.log",
+      "modules_cached": true
+    },
+    {
+      "index": 2,
+      "variant": "ordered",
+      "duration_s": 0.7540060839965008,
+      "log": "063-docker.log",
+      "modules_cached": true
+    },
+    {
+      "index": 2,
+      "variant": "naive",
+      "duration_s": 1.0186759589705616,
+      "log": "064-docker.log",
+      "modules_cached": false
+    },
+    {
+      "index": 3,
+      "variant": "naive",
+      "duration_s": 1.0614942910033278,
+      "log": "065-docker.log",
+      "modules_cached": false
+    },
+    {
+      "index": 3,
+      "variant": "ordered",
+      "duration_s": 0.8043403750052676,
+      "log": "066-docker.log",
+      "modules_cached": true
+    }
+  ],
+  "shutdown": [
+    {
+      "index": 1,
+      "variant": "shell",
+      "duration_s": 3.1686104999971576,
+      "exit_code": 137,
+      "signal_received": false,
+      "shutdown_finished": false,
+      "inflight_response": "requete terminee\n",
+      "stop_log": "072-docker.log"
+    },
+    {
+      "index": 1,
+      "variant": "exec",
+      "duration_s": 1.2213631659979,
+      "exit_code": 0,
+      "signal_received": true,
+      "shutdown_finished": true,
+      "inflight_response": "requete terminee\n",
+      "stop_log": "079-docker.log"
+    },
+    {
+      "index": 2,
+      "variant": "exec",
+      "duration_s": 1.217739082989283,
+      "exit_code": 0,
+      "signal_received": true,
+      "shutdown_finished": true,
+      "inflight_response": "requete terminee\n",
+      "stop_log": "086-docker.log"
+    },
+    {
+      "index": 2,
+      "variant": "shell",
+      "duration_s": 3.1532274169730954,
+      "exit_code": 137,
+      "signal_received": false,
+      "shutdown_finished": false,
+      "inflight_response": "requete terminee\n",
+      "stop_log": "093-docker.log"
+    },
+    {
+      "index": 3,
+      "variant": "shell",
+      "duration_s": 3.1602233750163577,
+      "exit_code": 137,
+      "signal_received": false,
+      "shutdown_finished": false,
+      "inflight_response": "requete terminee\n",
+      "stop_log": "100-docker.log"
+    },
+    {
+      "index": 3,
+      "variant": "exec",
+      "duration_s": 1.1971209170296788,
+      "exit_code": 0,
+      "signal_received": true,
+      "shutdown_finished": true,
+      "inflight_response": "requete terminee\n",
+      "stop_log": "107-docker.log"
+    }
+  ],
+  "docker": {
+    "Client": {
+      "Version": "29.8.1",
+      "ApiVersion": "1.56",
+      "DefaultAPIVersion": "1.56",
+      "GitCommit": "4a63305",
+      "GoVersion": "go1.26.8",
+      "Os": "darwin",
+      "Arch": "arm64",
+      "BuildTime": "Tue Sep 15 16:24:48 2026",
+      "Context": "desktop-linux"
+    },
+    "Server": {
+      "Platform": {
+        "Name": "Docker Desktop 4.93.0 (240920)"
+      },
+      "Version": "29.8.1",
+      "ApiVersion": "1.56",
+      "MinAPIVersion": "1.40",
+      "Os": "linux",
+      "Arch": "arm64",
+      "Components": [
+        {
+          "Name": "Engine",
+          "Version": "29.8.1",
+          "Details": {
+            "ApiVersion": "1.56",
+            "Arch": "arm64",
+            "BuildTime": "Tue Sep 15 16:25:04 2026",
+            "Experimental": "false",
+            "GitCommit": "464cd50",
+            "GoVersion": "go1.26.8",
+            "KernelVersion": "7.0.14-linuxkit",
+            "MinAPIVersion": "1.40",
+            "Module": "github.com/moby/moby/v2",
+            "ModuleVersion": "v2.0.0+unknown",
+            "Os": "linux"
+          }
+        },
+        {
+          "Name": "containerd",
+          "Version": "v2.3.5",
+          "Details": {
+            "GitCommit": "1294c24a7da8e5a793ed378161673abe94118892"
+          }
+        },
+        {
+          "Name": "runc",
+          "Version": "1.5.1",
+          "Details": {
+            "GitCommit": "v1.5.1-0-g8f2685a4"
+          }
+        },
+        {
+          "Name": "docker-init",
+          "Version": "0.19.0",
+          "Details": {
+            "GitCommit": "de40ad0"
+          }
+        }
+      ],
+      "GitCommit": "464cd50",
+      "GoVersion": "go1.26.8",
+      "KernelVersion": "7.0.14-linuxkit",
+      "BuildTime": "2026-09-15T16:25:04.000000000+00:00"
+    }
+  },
+  "go_version": "go version go1.26.11 linux/arm64",
+  "source_hashes": {
+    "go.mod": "518a97316db2e81424805498bfa813faa75100f0d2b7c26011240f5ed775f3c3",
+    "main.go": "0deb21b8d8b3f2f7773895ef3933f3f00082fc1b4d9d4bf1618ab7de7299e041",
+    "go.sum": "0bc3ed6c0782aa9090e414e133f44c5f4cb8bc2ff942b89fc3298c52eee332fd"
+  },
+  "deleted": {
+    "build": {
+      "duration_s": 0.2785356660024263,
+      "log": "049-docker.log",
+      "modules_cached": false
+    },
+    "visible_file_absent": true,
+    "token_layers": [
+      {
+        "layer": "blobs/sha256/43c5d72c3c42adcf117b5dbe5e7ceb5db59261f32525898f6deb073bca8e5e5e",
+        "path": "fake-token.txt"
+      }
+    ]
+  },
+  "secret": {
+    "build": {
+      "duration_s": 0.2456313750008121,
+      "log": "052-docker.log",
+      "modules_cached": false
+    },
+    "visible_file_absent": true,
+    "token_layers": []
+  },
+  "apt-later": {
+    "bytes": 126139522,
+    "build": {
+      "duration_s": 3.723253540985752,
+      "log": "055-docker.log",
+      "modules_cached": false
+    }
+  },
+  "apt-same": {
+    "bytes": 106478672,
+    "build": {
+      "duration_s": 3.506443791964557,
+      "log": "057-docker.log",
+      "modules_cached": false
+    }
+  },
+  "summary": {
+    "cache": {
+      "naive": {
+        "n": 3,
+        "median": 1.0614942910033278,
+        "minimum": 1.0186759589705616,
+        "maximum": 1.0797209169832058
+      },
+      "ordered": {
+        "n": 3,
+        "median": 0.7931564999744296,
+        "minimum": 0.7540060839965008,
+        "maximum": 0.8043403750052676
+      }
+    },
+    "shutdown": {
+      "exec": {
+        "n": 3,
+        "median": 1.217739082989283,
+        "minimum": 1.1971209170296788,
+        "maximum": 1.2213631659979
+      },
+      "shell": {
+        "n": 3,
+        "median": 3.1602233750163577,
+        "minimum": 3.1532274169730954,
+        "maximum": 3.1686104999971576
+      }
+    }
+  }
+}

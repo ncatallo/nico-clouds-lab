@@ -1,0 +1,6 @@
+[project]
+name = "docker-images-plus-legeres-experiment"
+version = "0.1.0"
+description = "Reproducible measurements for the video project"
+requires-python = ">=3.12"
+dependencies = []

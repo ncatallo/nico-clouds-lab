@@ -1,0 +1,23 @@
+# Fichiers locaux et secrets
+.DS_Store
+._*
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Environnements et traitements locaux
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+**/experiment/results/
+**/experiment/work/
+
+# Médias lourds : les ressources publiques sont du code et des documents
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3

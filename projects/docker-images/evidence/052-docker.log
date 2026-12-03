@@ -1,0 +1,26 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from build-secret.Dockerfile
+#1 transferring dockerfile: 208B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/alpine@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [stage-0 1/2] FROM docker.io/library/alpine@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+#4 CACHED
+
+#5 [stage-0 2/2] RUN --mount=type=secret,id=demo,required=true test -s /run/secrets/demo
+#5 DONE 0.1s
+
+#6 exporting to image
+#6 exporting layers done
+#6 writing image sha256:a1bfa8183d227deb2168d7af462583605540910d16fc0ed5d631bd39e4b979f6 done
+#6 naming to docker.io/library/nico-imglab:20261203t151419z-secret done
+#6 DONE 0.0s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/vvdsaorh78bdm9xsd7kospk4k
